@@ -1,0 +1,6 @@
+env_files:
+  - ".env"
+workflows:
+  process-file: "laurie_extraction_review.process_file:workflow"
+ui:
+  directory: ui
